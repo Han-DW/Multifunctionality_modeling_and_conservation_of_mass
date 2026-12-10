@@ -1,0 +1,11 @@
+# Python 3.11. Pin the versions used for the article (pip freeze) before publishing.
+python 3.11.5
+numpy==1.24.4
+pandas==2.0.3
+scipy==1.11.1
+openpyxl==3.0.10
+scikit-learn==1.3.0
+matplotlib==3.7.2
+plotly==5.9.0
+ipython==8.15.0
+jupyter==1.0.0
